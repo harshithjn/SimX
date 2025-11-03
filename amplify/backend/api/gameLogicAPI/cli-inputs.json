@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "paths": {
+    "/play": {
+      "name": "/play",
+      "lambdaFunction": "gameLogicLambda",
+      "permissions": {
+        "setting": "open"
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "resourceName": "companyDB",
+  "tableName": "Companies",
+  "partitionKey": {
+    "fieldName": "comp",
+    "fieldType": "string"
+  },
+  "gsi": [],
+  "triggerFunctions": []
+}

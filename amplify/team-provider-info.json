@@ -1,0 +1,43 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-simx-dev-98e17-authRole",
+      "UnauthRoleArn": "arn:aws:iam::324037322083:role/amplify-simx-dev-98e17-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::324037322083:role/amplify-simx-dev-98e17-authRole",
+      "Region": "ap-south-1",
+      "DeploymentBucketName": "amplify-simx-dev-98e17-deployment",
+      "UnauthRoleName": "amplify-simx-dev-98e17-unauthRole",
+      "StackName": "amplify-simx-dev-98e17",
+      "StackId": "arn:aws:cloudformation:ap-south-1:324037322083:stack/amplify-simx-dev-98e17/fe82e4d0-b8c3-11f0-b123-021b70a0e613",
+      "AmplifyAppId": "d17l0vk7j2wbxq"
+    },
+    "categories": {
+      "api": {
+        "simx": {},
+        "gameLogicAPI": {}
+      },
+      "function": {
+        "gameLogic": {
+          "deploymentBucketName": "amplify-simx-dev-98e17-deployment",
+          "s3Key": "amplify-builds/gameLogic-714263316d7a75317870-build.zip"
+        },
+        "gameLogicLambda": {
+          "deploymentBucketName": "amplify-simx-dev-98e17-deployment",
+          "s3Key": "amplify-builds/gameLogicLambda-753964694e555a394a6c-build.zip"
+        }
+      },
+      "hosting": {
+        "amplifyhosting": {
+          "appId": "d17l0vk7j2wbxq",
+          "type": "manual"
+        }
+      },
+      "auth": {
+        "simx74e9dcf1": {}
+      },
+      "storage": {
+        "companyDB": {}
+      }
+    }
+  }
+}

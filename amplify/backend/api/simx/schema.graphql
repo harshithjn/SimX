@@ -1,0 +1,15 @@
+type Company @model {
+  id: ID!
+  name: String! @index(name: "byName", queryField: "companiesByName")
+  valuation: Float
+  shares: Int
+  investors: [Investment] @hasMany(indexName: "byCompany", fields: ["id"])
+}
+
+type Investment @model {
+  id: ID!
+  companyID: ID! @index(name: "byCompany")
+  userID: ID! @index(name: "byUser")
+  amount: Float
+  company: Company @belongsTo(fields: ["companyID"])
+}

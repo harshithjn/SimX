@@ -1,0 +1,6 @@
+{
+  "AppSyncApiName": "simx",
+  "DynamoDBBillingMode": "PAY_PER_REQUEST",
+  "DynamoDBEnableServerSideEncryption": false,
+  "AuthModeLastUpdated": "2025-11-03T15:47:01.113Z"
+}
